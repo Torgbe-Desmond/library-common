@@ -1,5 +1,5 @@
 {
-  "name": "@commong/library",
+  "name": "@library/common",
   "version": "1.0.1",
   "description": "Common library for microservices (errors, middlewares, events)",
   "main": "./build/index.js",
