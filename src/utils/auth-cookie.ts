@@ -1,6 +1,6 @@
 import { CookieOptions, Response } from "express";
 
-export const AUTH_COOKIE_NAME = "jwt";
+export const AUTH_COOKIE_NAME = "session";
 
 const ONE_HOUR_MS = 60 * 60 * 1000;
 
