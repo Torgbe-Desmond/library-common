@@ -1,8 +1,10 @@
 import { Request, Response, NextFunction } from "express";
 import { NotAuthorizedError } from "../errors/not-authorized-error";
 
+type Roles = "seller" | "buyer" | "admin";
+
 export const requireRole = (
-  allowedRoles: string[],
+  allowedRoles: Roles[],
   req: Request,
   res: Response,
   next: NextFunction,
