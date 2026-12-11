@@ -5,7 +5,7 @@ import { AUTH_COOKIE_NAME } from "../utils/auth-cookie";
 interface UserPayload {
   id: string;
   email: string;
-  root: string;
+  roles: string[];
 }
 
 declare global {

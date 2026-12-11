@@ -9,3 +9,4 @@ export * from "./middlewares/error-handler";
 export * from "./middlewares/require-auth";
 export * from "./middlewares/validate-request";
 export * from "./utils/auth-cookie";
+export * from "./middlewares/require-role";
