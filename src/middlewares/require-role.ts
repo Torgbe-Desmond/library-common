@@ -10,11 +10,7 @@ export const requireRole = (
   res: Response,
   next: NextFunction,
 ) => {
-  if (!req.currentUser) {
-    throw new NotAuthorizedError();
-  }
-
-  const userRoles = req.currentUser.roles || [];
+  const userRoles = req.currentUser!.roles || [];
   if (!allowedRoles.some((role) => userRoles.includes(role))) {
     throw new ForbiddenError();
   }
