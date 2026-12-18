@@ -5,7 +5,6 @@ import { AUTH_COOKIE_NAME } from "../utils/auth-cookie";
 interface UserPayload {
   id: string;
   email: string;
-  storeId?: string;
   roles: string[];
 }
 
